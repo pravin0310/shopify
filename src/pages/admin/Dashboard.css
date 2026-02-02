@@ -1,0 +1,53 @@
+.dashboard-stats {
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  transition: border-color 0.2s, transform 0.1s;
+}
+
+.stat-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.dashboard-section h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.quick-actions {
+  list-style: none;
+}
+
+.quick-actions li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.quick-actions li:last-child {
+  border-bottom: none;
+}
+
+.quick-actions a {
+  color: var(--accent);
+}
+
+.quick-actions a:hover {
+  text-decoration: underline;
+}

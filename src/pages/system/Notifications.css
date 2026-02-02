@@ -1,0 +1,59 @@
+.notifications-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.notifications-toolbar span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 0.5rem;
+}
+
+.notifications-list {
+  padding: 0;
+  overflow: hidden;
+}
+
+.notification-item {
+  display: grid;
+  grid-template-columns: 160px 80px 1fr;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+  align-items: center;
+}
+
+.notification-item:last-child {
+  border-bottom: none;
+}
+
+.log-time {
+  color: var(--text-muted);
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+.log-type {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.log-info .log-type { color: var(--accent); }
+.log-success .log-type { color: var(--success); }
+.log-warning .log-type { color: var(--warning); }
+.log-error .log-type { color: var(--error); }
+
+.log-message {
+  color: var(--text-primary);
+}
+
+@media (max-width: 640px) {
+  .notification-item {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}

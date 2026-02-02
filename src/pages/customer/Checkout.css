@@ -1,0 +1,41 @@
+.checkout-steps {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+}
+
+.checkout-steps .active {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.checkout-form {
+  max-width: 520px;
+}
+
+.checkout-section h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.checkout-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  justify-content: flex-end;
+}
+
+.checkout-back {
+  margin-top: 1rem;
+}
+
+.checkout-back a {
+  color: var(--text-muted);
+}

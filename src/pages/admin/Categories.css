@@ -1,0 +1,13 @@
+.inline-edit {
+  width: 100%;
+  max-width: 200px;
+  padding: 0.4rem 0.6rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+}
+
+.page-actions {
+  margin-top: 1rem;
+}
